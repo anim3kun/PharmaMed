@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аптека «ФармаМед» | Лекарства с доставкой</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">⚕️</span>
+            <h1>Фарма<span>Мед</span></h1>
+        </div>
+        <nav>
+            <button id="cartBtn" class="nav-btn">
+                🛒 <span>Корзина</span>
+                <span id="cartCount" class="cart-badge">0</span>
+            </button>
+            <button id="profileBtn" class="nav-btn">👤 <span>Профиль</span></button>
+            <button id="ordersBtn" class="nav-btn">📋 <span>Заказы</span></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>💊 Ваше здоровье — наша забота</h2>
+                <p>Оригинальные препараты, быстрая доставка, круглосуточная поддержка</p>
+            </div>
+        </section>
+
+        <section class="filters">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Поиск по названию или действующему веществу...">
+            </div>
+            <select id="categorySelect">
+                <option value="">📦 Все категории</option>
+                <option value="витамины">💊 Витамины и минералы</option>
+                <option value="антибиотики">💉 Антибиотики</option>
+                <option value="обезболивающие">🩹 Обезболивающие</option>
+                <option value="сердечно-сосудистые">❤️ Сердечно-сосудистые</option>
+                <option value="желудочно-кишечные">🍽️ Желудочно-кишечные</option>
+            </select>
+            <button id="searchBtn" class="btn-primary">Найти</button>
+            <button id="resetBtn" class="btn-secondary">Сбросить</button>
+        </section>
+
+        <section class="catalog" id="catalogContainer"></section>
+    </main>
+
+    <footer>
+        <p>© 2024 ФармаМед — интернет-аптека. Все права защищены.</p>
+        <p class="footer-warning">⚠️ Перед применением лекарственных средств ознакомьтесь с инструкцией</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
